@@ -49,7 +49,7 @@ No package scripts, build scripts, test scripts, lint scripts, or GitHub Actions
 
 ## Deployment
 
-The project is deployed with GitHub Pages from the `main` branch at the repository root. It is served as a static site, so no build or server-side runtime is required.
+The project is deployed with GitHub Pages. The Pages source is the `main` branch and the `/` repository root.
 
 ## Production URL
 
