@@ -40,6 +40,14 @@ Unbeatable Tic-Tac-Toe is a browser-based implementation of the classic 3x3 tic-
 └── .gitignore
 ```
 
+## Local Installation & Setup
+
+This is a static website with no package dependencies or build step. Open `index.html` in a web browser from the repository root.
+
+## Available Scripts / Usage
+
+No package scripts, build scripts, test scripts, lint scripts, or GitHub Actions workflows are configured. Use the tic-tac-toe game directly through `index.html`.
+
 ## Deployment
 
 The project is deployed with GitHub Pages from the `main` branch at the repository root. It is served as a static site, so no build or server-side runtime is required.
