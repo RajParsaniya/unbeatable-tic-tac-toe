@@ -1,7 +1,5 @@
 # Unbeatable Tic-Tac-Toe
 
-## Project Title & Overview
-
 Unbeatable Tic-Tac-Toe is a browser-based implementation of the classic 3x3 tic-tac-toe game. The player uses `O`, while the computer uses `X` and chooses moves with the minimax algorithm. The game announces wins, losses, and ties and can be reset with the Replay button.
 
 ## Key Features
