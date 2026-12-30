@@ -53,4 +53,4 @@ The project is deployed with GitHub Pages. The Pages source is the `main` branch
 
 ## Production URL
 
-https://rajparsaniya.github.io/unbeatable-tic-tac-toe/
+https://rajparsaniya.github.io/unbeatable-tic-tac-toe
