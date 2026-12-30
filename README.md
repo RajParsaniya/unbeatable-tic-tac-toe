@@ -19,7 +19,7 @@ Unbeatable Tic-Tac-Toe is a browser-based implementation of the classic 3x3 tic-
 - HTML5
 - CSS3
 - Vanilla JavaScript
-- Poppins web font styling
+- Poppins font styling
 
 ## Folder / Project Structure
 
