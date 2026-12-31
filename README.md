@@ -39,7 +39,7 @@ Unbeatable Tic-Tac-Toe is a browser-based implementation of the classic 3x3 tic-
 └── README.md
 ```
 
-## Local Installation & Setup
+## Local Installation
 
 This is a static website with no package dependencies or build step. Open `index.html` in a web browser from the repository root.
 
