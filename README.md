@@ -25,18 +25,18 @@ Unbeatable Tic-Tac-Toe is a browser-based implementation of the classic 3x3 tic-
 
 ```text
 .
-├── index.html
-├── LICENSE
-├── README.md
-├── src
+├── src/
 │   ├── assets
 │   │   └── icon.svg
 │   ├── css
 │   │   └── style.css
 │   └── js
 │       └── jquery.js
+├── .gitignore
 ├── .prettierrc
-└── .gitignore
+├── index.html
+├── LICENSE
+└── README.md
 ```
 
 ## Local Installation & Setup
