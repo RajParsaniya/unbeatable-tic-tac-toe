@@ -21,7 +21,7 @@ Unbeatable Tic-Tac-Toe is a browser-based implementation of the classic 3x3 tic-
 - Vanilla JavaScript
 - Poppins font styling
 
-## Folder / Project Structure
+## Project Structure
 
 ```text
 .
@@ -39,11 +39,11 @@ Unbeatable Tic-Tac-Toe is a browser-based implementation of the classic 3x3 tic-
 └── README.md
 ```
 
-## Local Installation & Setup
+## Local Installation
 
 This is a static website with no package dependencies or build step. Open `index.html` in a web browser from the repository root.
 
-## Available Scripts / Usage
+## Available Scripts
 
 No package scripts, build scripts, test scripts, lint scripts, or GitHub Actions workflows are configured. Use the tic-tac-toe game directly through `index.html`.
 
